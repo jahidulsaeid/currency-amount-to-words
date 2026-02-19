@@ -2,8 +2,16 @@
   "name": "currency-amount-to-words",
   "version": "1.0.0",
   "description": "Convert numeric currency amounts into words with country-specific formatting",
-  "author": "",
+  "author": "jahidulsaeid",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jahidulsaeid/currency-amount-to-words.git"
+  },
+  "homepage": "https://github.com/jahidulsaeid/currency-amount-to-words#readme",
+  "bugs": {
+    "url": "https://github.com/jahidulsaeid/currency-amount-to-words/issues"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",

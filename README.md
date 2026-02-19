@@ -8,6 +8,11 @@
 
 [![npm version](https://img.shields.io/npm/v/currency-amount-to-words)](https://www.npmjs.com/package/currency-amount-to-words)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-repository-blue?logo=github)](https://github.com/jahidulsaeid/currency-amount-to-words)
+[![npm downloads](https://img.shields.io/npm/dm/currency-amount-to-words)](https://www.npmjs.com/package/currency-amount-to-words)
+
+📦 **npm:** [https://www.npmjs.com/package/currency-amount-to-words](https://www.npmjs.com/package/currency-amount-to-words)  
+🐙 **GitHub:** [https://github.com/jahidulsaeid/currency-amount-to-words](https://github.com/jahidulsaeid/currency-amount-to-words)
 
 ---
 
@@ -246,6 +251,94 @@ npm run format
 
 ---
 
+## Contributing
+
+Contributions are welcome! Whether it's a bug fix, new currency support, or documentation improvement — all help is appreciated.
+
+### How to Contribute
+
+1. **Fork the repository**
+
+   Click the **Fork** button at the top-right of the [GitHub repo](https://github.com/jahidulsaeid/currency-amount-to-words) to create your own copy.
+
+2. **Clone your fork**
+
+   ```bash
+   git clone https://github.com/<your-username>/currency-amount-to-words.git
+   cd currency-amount-to-words
+   ```
+
+3. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+4. **Create a feature branch**
+
+   ```bash
+   git checkout -b feat/my-new-feature
+   ```
+
+5. **Make your changes**
+
+   - Add or update code in the `src/` directory.
+   - Add tests for any new functionality in `src/__tests__/`.
+   - Run the test suite to make sure nothing is broken:
+
+     ```bash
+     npm test
+     ```
+
+6. **Lint & format**
+
+   ```bash
+   npm run lint
+   npm run format
+   ```
+
+7. **Commit your changes**
+
+   Write clear, descriptive commit messages:
+
+   ```bash
+   git commit -m "feat: add support for EUR currency"
+   ```
+
+8. **Push to your fork**
+
+   ```bash
+   git push origin feat/my-new-feature
+   ```
+
+9. **Open a Pull Request**
+
+   Go to the [original repository](https://github.com/jahidulsaeid/currency-amount-to-words) and click **New Pull Request**. Select your fork and branch, describe your changes, and submit.
+
+### Contribution Ideas
+
+- 🌍 **Add a new currency** – Register additional currencies in `src/currencyConfig.ts`.
+- 🐛 **Fix a bug** – Check the [issues page](https://github.com/jahidulsaeid/currency-amount-to-words/issues) for open bugs.
+- 📖 **Improve documentation** – Typos, examples, or better explanations are always welcome.
+- ✅ **Write tests** – Increase test coverage for edge cases.
+
+### Guidelines
+
+- Follow the existing code style and conventions.
+- Ensure all tests pass before submitting a PR.
+- Keep PRs focused — one feature or fix per PR.
+- Be respectful and constructive in discussions.
+
+---
+
 ## License
 
 [MIT](LICENSE)
+
+---
+
+## Links
+
+- 📦 **npm:** [https://www.npmjs.com/package/currency-amount-to-words](https://www.npmjs.com/package/currency-amount-to-words)
+- 🐙 **GitHub:** [https://github.com/jahidulsaeid/currency-amount-to-words](https://github.com/jahidulsaeid/currency-amount-to-words)
+- 🐛 **Issues:** [https://github.com/jahidulsaeid/currency-amount-to-words/issues](https://github.com/jahidulsaeid/currency-amount-to-words/issues)
