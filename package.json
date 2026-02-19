@@ -1,6 +1,6 @@
 {
   "name": "currency-amount-to-words",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Convert numeric currency amounts into words with country-specific formatting",
   "author": "jahidulsaeid",
   "license": "MIT",
